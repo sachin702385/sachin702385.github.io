@@ -1,4 +1,0 @@
-Save your 3 screenshots in this folder with these exact filenames:
-1. sales-ops-dashboard.png   (Sales & Customer Operations Performance Dashboard)
-2. smartops-tasks-sla.png    (SmartOps Copilot Tasks & SLA screenshot)
-3. salesforce-bank-app.png   (Salesforce Bank Management Lightning App screenshot)
